@@ -27,6 +27,9 @@ def decompression(msg):
 def test():
     print(decompression("e[1]r[1]g[1]d[1]a[1]"))
     print(decompression("r[3]t[5]g[3]d[2]e[1]"))
+    print(decompression("a[3]d[3]e[3]v[5]"))
+    print(decompression(
+        "H[1]e[1]l[2]o[1] [1]t[1]h[1]e[1]r[1]e[1],[1] [1]h[1]o[1]w[1] [1]a[1]r[1]e[1] [1]y[1]o[1]u[1] [1]d[1]o[1]i[1]n[1]g[1] [1]f[1]i[1]n[1]e[1] [1]m[1]a[2]n[1]"))
 
 
 test()

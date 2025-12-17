@@ -21,6 +21,8 @@ def main():
     print(compression("ergda"))
     print(compression(""))
     print(compression(" ;';''"))
+    print(compression("Hello there, how are you doing fine maan"))
+    print(compression(input("Enter a string to compress: ")))
 
 
 main()
